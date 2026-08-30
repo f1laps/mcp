@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.f1laps/mcp",
+  "title": "F1Laps",
+  "description": "Read-only F1 game laps, telemetry, setups, leaderboard benchmarks, and progress.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.f1laps.com/faqs/f1laps-mcp/",
+  "repository": {
+    "url": "https://github.com/F1Laps/mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.f1laps.com/static/icons/favicon/app-icon-large.png",
+      "mimeType": "image/png",
+      "sizes": ["1024x1024"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.f1laps.com/mcp"
+    }
+  ]
+}

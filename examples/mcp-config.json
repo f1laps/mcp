@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "f1laps": {
+      "type": "http",
+      "url": "https://www.f1laps.com/mcp"
+    }
+  }
+}
